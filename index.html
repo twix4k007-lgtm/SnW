@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head><script type="text/javascript" src="/___vscode_livepreview_injected_script"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CoreFit — Fitness & Wellness Program</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="PulseFit — Minimal, modern fitness & wellness program. Join workouts, yoga, and strength training." />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">CoreFit</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact" class="btn-outline">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="overlay"><video src="https://www.pexels.com/download/video/5320003/" autoplay loop=1"></video></div>
+    <div class="container hero-content">
+      <h1>Train Smart. Live Strong.</h1>
+      <p class="lead">A full-spectrum fitness & wellness program — built for real life. Strength, mobility, and mindful recovery.</p>
+      <div class="hero-cta">
+        <a href="#programs" class="btn-primary">Explore Programs</a>
+        <a href="#contact" class="btn-ghost">Start Free Trial</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>8</strong><span>Weeks</span></div>
+        <div><strong>3</strong><span>Program Tracks</span></div>
+        <div><strong>24/7</strong><span>Support</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2>What is CoreFit?</h2>
+        <p>CoreFit is a modern fitness & wellness program combining strength training, mobility work, and guided recovery. Designed for beginners and busy people, our plans are simple, effective, and built around real progress.</p>
+        <ul class="features">
+          <li>Personalized, beginner-friendly routines</li>
+          <li>Progress tracking & tips</li>
+          <li>Nutrition guidance & recovery tools</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Start Your Free Trial</a>
+      </div>
+      <div class="about-image">
+   
+        <img src="https://images.pexels.com/photos/5485637/pexels-photo-5485637.jpeg" alt="Trainer guiding client" />
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" class="section programs">
+    <div class="container">
+      <h2>Programs</h2>
+      <p class="sub">Pick a track that fits your goals — each program is structured with weekly workouts and recovery days.</p>
+
+      <div class="program-grid">
+        <article class="program card card-bg-1">
+          <div class="card-overlay"></div>
+          <div class="card-body">
+            <h3>Weight Loss</h3>
+            <p>High-energy circuits, metabolic conditioning, and nutrition tips to burn fat and keep muscle.</p>
+            <a href="#contact" class="btn-outline">Join Now</a>
+          </div>
+        </article>
+
+        <article class="program card card-bg-2">
+          <div class="card-overlay"></div>
+          <div class="card-body">
+            <h3>Strength</h3>
+            <p>Structured progressive strength program focused on building power and functional muscle.</p>
+            <a href="#contact" class="btn-outline">Join Now</a>
+          </div>
+        </article>
+
+        <article class="program card card-bg-3">
+          <div class="card-overlay"></div>
+          <div class="card-body">
+            <h3>Yoga & Mobility</h3>
+            <p>Gentle mobility flows and restorative yoga — perfect for recovery and improved movement.</p>
+            <a href="#contact" class="btn-outline">Join Now</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <h2>What members say</h2>
+      <div class="test-grid">
+        <figure class="test-card">
+          <img src="https://images.pexels.com/photos/1302928/pexels-photo-1302928.jpeg" alt="Member photo">
+          <blockquote>"CoreFit made fitness simple. I built strength without spending hours at the gym."</blockquote>
+          <figcaption>- Sarah, 28</figcaption>
+        </figure>
+
+        <figure class="test-card">
+          <img src="https://images.pexels.com/photos/1865131/pexels-photo-1865131.jpeg" alt="Member photo">
+          <blockquote>"The programs are easy to follow and the coaches are super supportive. Highly recommend."</blockquote>
+          <figcaption>- Marcus, 34</figcaption>
+        </figure>
+
+        <figure class="test-card">
+          <img src="https://images.pexels.com/photos/2092479/pexels-photo-2092479.jpeg" alt="Member photo">
+          <blockquote>"I regained mobility and energy — the yoga track is a surprise favorite."</blockquote>
+          <figcaption>- Togi, 31</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div class="contact-card">
+        <h2>Start your free trial</h2>
+        <p>Sign up and we'll reach out with next steps. No payment required to start.</p>
+        <form id="contactForm" action="#" method="post" onsubmit="return false;">
+          <label>
+            Full name
+            <input type="text" name="name" required placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+          <label>
+            Program interest
+            <select name="program">
+              <option>Weight Loss</option>
+              <option>Strength</option>
+              <option>Yoga & Mobility</option>
+            </select>
+          </label>
+          <button class="btn-primary" type="submit" onclick="fakeSubmit()">Request Trial</button>
+        </form>
+        <p class="fineprint">We respect your privacy — no spam. This form is a demo (no backend).</p>
+      </div>
+
+      <div class="contact-info">
+        <h3>Connect with us</h3>
+        <p>Email: <a href="mailto:hello@corefit.example">hello@corefit.example</a></p>
+        <p>Follow: 
+          <a href="#" aria-label="Instagram">IG</a> · 
+          <a href="#" aria-label="YouTube">YT</a> · 
+          <a href="#" aria-label="Twitter">X</a>
+        </p>
+
+        <div class="map-preview">
+          <img src="https://images.pexels.com/photos/2294363/pexels-photo-2294363.jpeg" alt="Gym preview">
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> CoreFit. All rights reserved.</div>
+      <div class="small">Made with ♥️ NSTian• <a href="#hero">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
